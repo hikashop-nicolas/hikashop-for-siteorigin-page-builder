@@ -25,6 +25,8 @@ final class Listing {
 	 * Hooks the listing query of HikaShop.
 	 */
 	public static function init() {
+		// HikaShop 6.8.4+ fires hikashop_ prefixed event hooks, older releases the bare name
+		add_action( 'hikashop_onBeforeProductListingLoad', array( __CLASS__, 'restrict' ), 10, 8 );
 		add_action( 'onBeforeProductListingLoad', array( __CLASS__, 'restrict' ), 10, 8 );
 	}
 

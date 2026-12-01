@@ -43,6 +43,10 @@
 	</ul>
 </div>
 <div id="changelog"><span class="blue_title">Changelog</span>
+	<p class="version">1.0.4 on the 1st of December 2026</p>
+	<ul>
+		<li>Works with HikaShop 6.8.4 and later, where HikaShop events reach WordPress under a hikashop_ prefixed name: the products chosen by hand in a Products widget show again, in the order you gave. Older HikaShop releases keep working.</li>
+	</ul>
 	<p class="version">1.0.3 on the 26th of November 2026</p>
 	<ul>
 		<li>Tested with WordPress 7.2; the plugin works as in 1.0.2.</li>

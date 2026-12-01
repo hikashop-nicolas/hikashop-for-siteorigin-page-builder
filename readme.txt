@@ -4,7 +4,7 @@ Tags: hikashop, siteorigin, page builder, ecommerce, shop
 Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,9 @@ Yes, with HikaShop's layout overrides: copy the HikaShop layout file into the hi
 6. The product page layout setting.
 
 == Changelog ==
+
+= 1.0.4 =
+* Works with HikaShop 6.8.4 and later, where HikaShop events reach WordPress under a hikashop_ prefixed name: the products chosen by hand in a Products widget show again, in the order you gave. Older HikaShop releases keep working.
 
 = 1.0.3 =
 * Tested with WordPress 7.2; the plugin works as in 1.0.2.
